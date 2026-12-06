@@ -4,7 +4,7 @@
 
 瞳小隅是个学自然地理的女孩，大家也叫她小鱼。瞳伴把她的窗边书桌做成了一个安卓小应用。你可以定一段专注时间，结束时写下今天做到哪儿了，也可以翻看小隅的画、给她换头像，或和她聊几句。
 
-**[手机下载最新版 APK](https://github.com/feng6645/iriside-releases/releases/latest/download/Iriside.apk)** · [查看每一版的变化](https://github.com/feng6645/iriside-releases/releases)
+**[手机下载最新版 APK](https://github.com/feng6645/iriside-releases/releases/latest/download/Iriside.apk)** · [镜像下载最新版](https://gh-proxy.org/https://github.com/feng6645/iriside-releases/releases/latest/download/Iriside.apk) · [查看每一版的变化](https://github.com/feng6645/iriside-releases/releases)
 
 **语音功能未完工。** 目前可以在「我的 → 声音设置」配置服务并试用台词朗读。文字聊天在「我的 → 聊天模型」单独配置。
 
@@ -24,6 +24,7 @@
 2. 已装 2.0.3 的手机直接覆盖安装，可以接着用原来的聊天、草稿和头像。如果装的是早期单独发布的 1.2.2「窗边」，请先用它的备份功能导出，再到瞳伴里导入可迁移的记录。
 3. 从 2.1 起，打开或切回 App 发现新版时，小鱼会递来写着更新内容的便笺。打开时离线，恢复连接后会补查。普通 Wi-Fi 等非计费网络会同时预下载，使用计费流量时由你决定是否下载。
 4. 点「稍后再说」或返回键可把这个版本的提醒推迟六小时。想立即检查或关闭自动检查，可以去「我的 → 应用更新」。点「安装更新」后按手机提示确认，安装后首次打开会看到本版变化，也可以在更新设置里重看。
+5. 从 2.1.2 起，GitHub 直连不畅时会自动尝试镜像，便笺上能看到下载线路和进度。支持续传的线路会接着已下载的部分继续。App 会验证清单的发布签名，再核对安装包的大小、哈希、包名、版本和签名。旧版手机连不上 GitHub 时，可以用页面开头的镜像链接覆盖安装一次。
 
 ## 记录、联网和备份
 
