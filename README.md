@@ -1,7 +1,5 @@
 # 瞳伴 · 小隅的窗边书桌
 
-学生作业，随便做的。
-
 瞳小隅是个学自然地理的女孩，大家也叫她小鱼。瞳伴把她的窗边书桌做成了一个安卓小应用。你可以定一段专注时间，结束时写下今天做到哪儿了，也可以翻看小隅的画、给她换头像，或和她聊几句。
 
 **[手机下载最新版 APK](https://github.com/feng6645/iriside-releases/releases/latest/download/Iriside.apk)** · [镜像下载最新版](https://gh-proxy.org/https://github.com/feng6645/iriside-releases/releases/latest/download/Iriside.apk) · [查看每一版的变化](https://github.com/feng6645/iriside-releases/releases)
